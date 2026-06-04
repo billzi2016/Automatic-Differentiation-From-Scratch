@@ -1,0 +1,11 @@
+# 核心依赖
+numpy>=1.21
+
+# 测试
+pytest>=7.0
+
+# 可选：examples/03_mnist_lite.py 需要
+scikit-learn>=1.0
+
+# 可选：tests/test_integration.py 中的 PyTorch 梯度对比测试需要
+# torch>=2.0
